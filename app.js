@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-const title = "v2.0";
+const title = "2.1-beta";
 =======
 const title = "ระบบร้านค้าออนไลน์ Pro";
 >>>>>>> title-pro
